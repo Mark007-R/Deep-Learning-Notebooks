@@ -1,4 +1,4 @@
-# DeepLearnLab
+# Deep-Learning-Notebooks
 
 A collection of deep learning and machine learning notebooks built using Python and popular libraries like TensorFlow, Keras, and Scikit-learn. The projects cover a range of supervised learning tasks such as classification and regression, as well as incident root cause analysis.
 
