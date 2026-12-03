@@ -1,0 +1,11 @@
+# Shared dependencies for all notebooks and the chatbot script
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow>=2.16    # Keras 3 ships with TensorFlow
+nltk                # Spam_Classification
+kagglehub           # Churn_Predictor_ANN downloads its dataset with it
+textblob            # Sentiment Chatbot
+jupyter
